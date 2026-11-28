@@ -1,0 +1,193 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    overflow-x: hidden;
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #ffeaf2,
+        #ffc4dc
+    );
+    background-image: url("soory.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card {
+    width: 100%;
+    max-width: 430px;
+    background: rgba(255,255,255,0.9);
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 30px;
+    box-shadow: 0 15px 45px rgba(255, 70, 140, 0.2);
+    position: relative;
+    z-index: 2;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.top-heart {
+    font-size: 45px;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+}
+
+h1 {
+    color: #e84393;
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.teddy {
+    font-size: 95px;
+    margin: 15px 0;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+h2 {
+    color: #e84393;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.typing {
+    min-height: 85px;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.flower {
+    font-size: 35px;
+    margin: 15px;
+}
+
+h3 {
+    color: #d63384;
+    margin: 15px 0;
+}
+
+.small-text {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    border: none;
+    padding: 13px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yesBtn {
+    background: #ff4f9a;
+    color: white;
+}
+
+#yesBtn:hover {
+    background: #e84393;
+    transform: scale(1.08);
+}
+
+#noBtn {
+    background: #ffe0ed;
+    color: #e84393;
+}
+
+#noBtn:hover {
+    background: #ffc5dc;
+}
+
+#response {
+    margin-top: 25px;
+    color: #e84393;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 11px;
+    color: #d77ba3;
+}
+
+.hearts-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    animation: floatUp 6s linear forwards;
+    opacity: 0.7;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 400px) {
+    .card {
+        padding: 25px 17px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .teddy {
+        font-size: 75px;
+    }
+}
